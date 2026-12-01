@@ -1,4 +1,4 @@
-emacs-cmd ?= flatpak run org.gnu.emacs
+emacs-cmd ?= emacs
 
 # Define variables
 CONFIG_FILE = config.org
